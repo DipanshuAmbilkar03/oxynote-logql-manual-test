@@ -1,0 +1,31 @@
+{
+  "pr": "oxynote/oxynote#500",
+  "branch": "fix/logql-regex-value-completions",
+  "head": "dd1b018",
+  "environment": {
+    "node": "v26.13.0",
+    "pnpm": "10.34.9",
+    "browser": "Chromium 155.0.8059.84 (Playwright)",
+    "app": "Nuxt dev server, real QueryEditor component",
+    "dataSource": "stubbed Loki API with values api, api-gateway, web"
+  },
+  "case1": {
+    "query": "{app=~\"api|\"",
+    "action": "Ctrl+Space",
+    "labels": ["api", "api-gateway", "web"],
+    "tooltip": 1
+  },
+  "case2": {
+    "query": "{app=~\"a|zz\"}",
+    "cursor": "after the first alternative, before |",
+    "action": "Ctrl+Space",
+    "labels": ["api", "api-gateway", "web"],
+    "tooltip": 1
+  },
+  "case3": {
+    "query": "{app=~\"a|zz\"}",
+    "cursor": "after the first alternative, before |",
+    "action": "Ctrl+Space, Enter on api",
+    "result": "{app=~\"a|api\"}"
+  }
+}
