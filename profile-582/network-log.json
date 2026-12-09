@@ -1,0 +1,28 @@
+{
+  "failedAt": "http://localhost:3000/manual-test-17968320/Welcome-to-Oxynote-dccnmqt7jdl9slkbii4g",
+  "error": "page.reload: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for navigation until \"networkidle\"\u001b[22m\n",
+  "apiCalls": [
+    {
+      "method": "PUT",
+      "url": "http://localhost:8080/api/users/image",
+      "status": 201,
+      "body": null
+    },
+    {
+      "method": "POST",
+      "url": "http://localhost:8081/api/auth/update-user",
+      "status": 200,
+      "body": {
+        "image": "http://localhost:8080/api/users/zKfDLtyxTK35uzv0PPr9mR6P1i0cuMdS/image?v=20261209160203"
+      }
+    },
+    {
+      "method": "POST",
+      "url": "http://localhost:8081/api/auth/update-user",
+      "status": 200,
+      "body": {
+        "name": "Ada Lovelace"
+      }
+    }
+  ]
+}
